@@ -1,3 +1,4 @@
+
 | Command | Permission | Description |
 | `/setspawn [SpawnName] <Priority>` | neospawnpoints.setspawn | Sets a spawn point at the location you're standing at. Priority defaults to 0 if not included. |
 | `/delspawn [SpawnName]` | neospawnpoints.delspawn | Deletes an existing spawn point. |
