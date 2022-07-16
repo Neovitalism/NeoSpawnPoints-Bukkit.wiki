@@ -21,7 +21,7 @@ SpawnPoints:
 # Below is not included. It's just an example.
 
   ExampleSpawn: 
-  # The name of the spawn point. Permission for each spawn is neospawnpoints.spawnname. (In this case: neospawnpoints.examplespawn)
+  # The name of the spawn point. Permission for each spawn is neospawnpoints.spawnname (In this case: neospawnpoints.examplespawn)
 
     location: x:0.0,y:0.0,z:0.0,yaw:0.0,pitch:0.0,world:b919ef21-d728-480a-b747-77da58253cfd
     # The location of the spawn point, stored by the plugin. No numbers are formatted, so you may want to clean them up manually.
