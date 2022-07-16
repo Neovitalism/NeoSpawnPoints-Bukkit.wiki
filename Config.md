@@ -1,6 +1,7 @@
 ```yaml
 Prefix: 'DEFAULT'
-# This is the prefix shown to players in the messages below. "DEFAULT" shows them the NeoSpawnPoints prefix. 
+# This is the prefix shown to players in the messages below. Supports hex and colour codes.
+# "DEFAULT" shows them the NeoSpawnPoints prefix. 
 # All Admin commands will still show the NSP Prefix. Set as an empty string to disable.
 
 Teleported-Message: '&aTeleported to x:{x} y:{y} z:{z} in world {world}!'
