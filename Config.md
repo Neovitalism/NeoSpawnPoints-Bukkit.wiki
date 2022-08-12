@@ -35,7 +35,8 @@ First-Join-Spawn: ''
 # What spawn players will teleport to on first join.
 
 Spawn-No-Respawn: true
-# Whether or not players get teleported to their spawn when they die and have no other spawn point. This may interfere with some plugins similar features, like setting /home to their spawnpoint. Let me know if it does.
+# Whether or not players get teleported to their spawn when they die and have no other spawn point. 
+# This may interfere with some plugins similar features, like setting /home to their spawnpoint. Let me know if it does.
 
 SpawnPoints:
 # The spawn points that exist, stored by /setspawn.
