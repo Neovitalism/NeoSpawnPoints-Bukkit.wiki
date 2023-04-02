@@ -38,6 +38,9 @@ Spawn-No-Respawn: true
 # Whether or not players get teleported to their spawn when they die and have no other spawn point. 
 # This may interfere with some plugins similar features, like setting /home to their spawnpoint. Let me know if it does.
 
+Force-Spawn-On-Join: false
+# Whether or not the player will be teleported to their spawn every time they join the server.
+
 SpawnPoints:
 # The spawn points that exist, stored by /setspawn.
 # Below is not included. It's just an example.
